@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Environment variables and API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+
+# Uploaded documents
+documents/
+
+# FAISS vector storage
+vector_store/
+
+# Backup files
+*_backup.py
+*_before_cache.py
