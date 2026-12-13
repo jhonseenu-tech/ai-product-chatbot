@@ -110,6 +110,34 @@ API documentation: http://127.0.0.1:8000/docs
 8. Generate context-based answers using Gemini.
 9. Return the answer with source references when available.
 
+
+## Sample Product Catalogue
+
+A fictional manufacturing product catalogue is included
+for demonstration and testing purposes.
+
+[Download Sample Product Catalogue](sample_documents/product_catalogue.pdf)
+
+### How to Test
+
+1. Start the FastAPI backend.
+2. Start the Streamlit frontend.
+3. Upload the sample product catalogue.
+4. Click Process PDF.
+5. Ask product-related questions.
+
+### Sample Product Information
+
+| Product | Model | Price | Warranty |
+|---|---|---|---|
+| Industrial Hydraulic Pump | HP-100 | INR 25,000 | 12 months |
+| Industrial Air Compressor | AC-200 | INR 45,000 | 24 months |
+| Centrifugal Water Pump | WP-300 | INR 15,000 | 18 months |
+
+All product information is fictional and intended
+for demonstration purposes only.
+
+
 ## Sample Questions
 
 - What is the price of AC-200?
